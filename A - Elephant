@@ -1,0 +1,24 @@
+#include <iostream>
+
+using namespace std;
+int e, l;
+int main() {
+
+    cin >> e;
+
+    while (e) {
+       if (e >= 5) {
+           l++;
+           e -= 5;
+       }
+
+        else if (e == 4 || e == 3 || e == 2 || e == 1) {
+            l++;
+            e = 0;
+        }
+    }
+
+    cout << l;
+
+    return 0;
+}
